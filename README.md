@@ -15,6 +15,8 @@ I don't know well enough, javascript; and with a framework I never learned much 
 Needless to say, everything in this repo other than these few paragraphs is pure slop, but the tool has been
 working great for me, so I hope it works great for you as well.
 
+![CodeRead workspace](docs/coderead-webapp-screenshot.png)
+
 ## Setup
 
 ```bash
