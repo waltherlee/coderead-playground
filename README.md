@@ -2,10 +2,10 @@
 
 Practice reading and reviewing real open-source code with an AI Socratic tutor.
 
-With AI agents writing more and more code around me, almost most of it at this point, I fall frequently into a position where
-I wish I was better and faster at grasping patterns and pointing out the general ideas and intentions in code changes.
+With AI agents writing more and more code around me, almost all of it at this point, I often find myself in a position where
+I wish I were better and faster at grasping patterns and pointing out the general ideas and intentions in code changes.
 
-This became more obvious to me a few weeks ago when I started learning a new language. The usual challenges of knowing the right library
+This became more clear to me a few weeks ago when I started learning a new language. The usual challenges of knowing the right library
 or built-in packages to do something isn't really a blocker anymore, but it takes time to get familiar with the standard and common
 approaches, dependencies and project structures that are automatically selected and built by an agent.
 
