@@ -10,7 +10,7 @@ or built-in packages to do something isn't really a blocker anymore, but it take
 approaches, dependencies and project structures that are automatically selected and built by an agent.
 
 I asked an AI to build this app for me, to practice and improve. Funny enough, it's built in a language
-I don't know well enough, javascript; and with a framework I never learned much about: node.
+I don't know well enough, typescript; and with a framework I never learned much about: node.
 
 Needless to say, everything in this repo other than these few paragraphs is pure slop, but the tool has been
 working great for me, so I hope it works great for you as well.
